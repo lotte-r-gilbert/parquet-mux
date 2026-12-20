@@ -1,0 +1,5 @@
+# configured for parquet-mux (lotte-r-gilbert)
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
