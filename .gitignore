@@ -1,0 +1,6 @@
+# local ignores - lotte-r-gilbert
+.DS_Store
+*.local
+.direnv/
+.vscode/
+tmp/
